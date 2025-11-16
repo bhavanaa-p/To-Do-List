@@ -1,0 +1,95 @@
+📌 To-Do List App (Java Console Project)
+
+A simple and beginner-friendly Java console-based To-Do List application.
+It allows users to add, view, and delete tasks directly from the terminal.
+This project is perfect for students and beginners who want to practice Java basics like loops, conditions, ArrayLists, and user input handling.
+
+🚀 Features
+
+➕ Add Task
+Users can write a new task and store it in the list.
+
+📋 View All Tasks
+Displays all tasks with index numbers for easy reference.
+
+❌ Delete Task
+Users can remove any task by entering its task number.
+
+🔁 Interactive Menu
+Clean console UI that continuously runs until you choose Exit.
+
+🛠️ Tech Stack
+
+Java 8+
+
+VS Code or any Java IDE (IntelliJ / Eclipse / NetBeans)
+
+ArrayList, Scanner, and basic Java control flow
+
+📂 Project Structure
+TodoApp.java
+
+
+There is only one file which contains the entire logic.
+
+▶️ How to Run the Project
+Option 1: Using VS Code
+
+Install Extension Pack for Java
+
+Open VS Code → Create a folder
+
+Add file: TodoApp.java
+
+Paste the project code
+
+Click the Run ▶️ button
+
+Option 2: Using Terminal
+
+Run these commands:
+
+javac TodoApp.java
+java TodoApp
+
+📘 Sample Output
+---- To-Do List ----
+1. Add Task
+2. View Tasks
+3. Delete Task
+4. Exit
+Choose:
+
+🎯 Learning Objectives
+
+This project helps you understand:
+
+How to use ArrayList in Java
+
+How to handle user input with Scanner
+
+How to write switch-case menus
+
+How to structure a simple Java application
+
+How to work with loops and conditions
+
+🧩 Possible Future Improvements
+
+You can extend this project by adding:
+
+Save tasks to a file
+
+Create a GUI (Swing/JavaFX) version
+
+Add task deadlines, priority levels, or status
+
+Convert to an OOP model with a Task class
+
+📄 License
+
+This project is free to use for learning or personal use.
+
+🙌 Acknowledgements
+
+Thanks to the Java community for simple and powerful tools that make learning programming easier.
